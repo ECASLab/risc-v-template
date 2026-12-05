@@ -73,17 +73,17 @@ la titularidad, las licencias ni los permisos de redistribución.
 
 ## 5. Hitos de publicación y condiciones por confirmar
 
-- [ ] Confirmar titularidad y autorización del código.
-- [ ] Elegir y aprobar la licencia del repositorio.
-- [ ] Revisar atribuciones y licencias de terceros.
-- [ ] Resolver autorización para redistribuir firmware.
+- [x] Confirmar titularidad y autorización del código.
+- [x] Seleccionar e incorporar la licencia CERN-OHL-P-2.0 al repositorio, conforme a la indicación del tutor del TFG.
+- [x] Revisar atribuciones y licencias de terceros.
+- [x] Resolver autorización para redistribuir firmware.
 - [x] Completar revisión estática de documentación (D.7.d).
 - [x] Conciliar objetivos y entregables del TFG.
   Referencia: [especificación técnica](technical-specification.md), sección 7.
   Consolidación documental retrospectiva; no implica nuevas pruebas.
 - [x] Integrar la rama de entrega en `main` (D.7.h).
 - [x] Crear etiqueta de versión y GitHub Release (`v1.0.0`).
-- [ ] Verificar descarga desde GitHub.
+- [x] Verificar descarga desde GitHub.
 
 ## 6. Estado actual
 
@@ -94,6 +94,12 @@ de las campañas de validación documentadas.
 El firmware reconstruido no fue validado nuevamente
 en hardware. Las condiciones de redistribución de
 terceros siguen sujetas a confirmación.
+
+La licencia CERN-OHL-P-2.0 se encuentra incorporada
+en el archivo [LICENSE](../LICENSE) de la rama main.
+
+Los componentes de terceros conservan sus respectivas
+licencias y condiciones de redistribución.
 
 Este documento no concede una licencia, no sustituye
 la autorización institucional y no certifica que los
