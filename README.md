@@ -199,19 +199,25 @@ validación física en la KV260.
 
 ## Estado de distribución
 
-El repositorio dispone de la publicación `v1.0.0`,
-correspondiente al commit `73694be`.
-La rama `main` incorpora la limpieza posterior
-`ba29e03`, sin cambios en el RTL respecto de
-la versión publicada.
+El repositorio dispone de la publicación `v1.0.0`, correspondiente al commit `73694be`, que conserva la referencia técnica documentada en el Trabajo Final de Graduación.
 
-Las condiciones de licencia y redistribución
-deben confirmarse con los responsables del proyecto
-antes de publicar nuevos artefactos compilados.
+## Licencia
 
-No debe suponerse autorización para redistribuir
-firmware original del laboratorio ni componentes
-de terceros.
+El diseño de hardware y los archivos propios autorizados del proyecto se distribuyen bajo la licencia [CERN-OHL-P-2.0](LICENSE) (CERN Open Hardware Licence Version 2 - Permissive).
+
+SPDX-License-Identifier: CERN-OHL-P-2.0
+
+Los componentes de terceros conservan sus respectivas licencias y condiciones de redistribución. Esta licencia no concede derechos adicionales sobre dichos componentes ni sobre firmware propietario.
+
+## Autoría
+
+- Autor del TFG: Saúl Ramírez Villalobos.
+- Institución: Tecnológico de Costa Rica.
+- Escuela: Ingeniería Electrónica.
+- Laboratorio: ECASLab.
+- Año: 2026.
+
+Proyecto desarrollado como Trabajo Final de Graduación para optar por el grado académico de Licenciatura en Ingeniería Electrónica.
 
 ## Documentación técnica adicional
 
